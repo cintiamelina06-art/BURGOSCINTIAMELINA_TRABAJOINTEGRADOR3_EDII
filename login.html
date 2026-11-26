@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Acceso - Dulcemel</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Dulcemel</h1>
+        <p>Pasteleria artesanal hecha con amor.</p>
+    </header>
+    <main>
+        <h2 id="titulo-login">Iniciar sesion</h2>
+        <form id="formulario">
+            <label for="correo">Correo electronico:</label>
+            <input type="email" id="correo" required>
+            <label for="contrasena">Contraseña:</label>
+            <input type="password" id="contrasena" minlength="8" required>
+            <button type="submit">Ingresar</button>
+
+        </form>
+        <p id="mensaje"></p>
+    </main>
+    <script src="login.js" defer></script>
+</body>
+</html>

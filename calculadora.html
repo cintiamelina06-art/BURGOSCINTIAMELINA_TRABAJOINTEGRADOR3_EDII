@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Calculadora Dulcemel</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body>
+        <header>
+            <h1>Dulcemel</h1>
+            <p>Pasteleria artesanal hecha con amor.</p>
+        </header>
+        <main>
+            <section id="calculadora">
+                <h2>Calculadora Dulcemel</h2>
+                <label for="numero1">Primer numero:</label>
+                <input type="number" id="numero1">
+                <label for="numero2">Segundo numero</label>
+                <input type="number" id="numero2">
+                <label for="operacion">Operacion:</label>
+                <select id="operacion">
+                    <option value="+">Suma (+)</option>
+                    <option value="-">Resta (-)</option>
+                    <option value="*">Multiplicacion (*)</option>
+                    <option value="/">Division (/)</option>
+                </select>
+                <br><br>
+                <button type="button" id="calcular">Calcular</button>
+                <p>Resultado:<outpud id="resultado"></outpud></p>
+            </section>
+        </main>
+        <footer>
+            <p>Dulcemel-Pasteleria artesanal</p>
+        </footer>
+        <script src="script.js" defer></script>
+    </body>
+</html>

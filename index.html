@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Dulcemel</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet"
+    href="estilos.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Dulcemel</h1>
+        <p>Pasteleria artesanal hecha con amor.</p>
+    </header>
+
+<nav>
+    <ul class="menu">
+        <li>
+            <a href="#">Menu Dulcemel</a>
+            <ul class="submenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="login.html">Formulario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+             </ul>
+        </li>
+    </ul>
+</nav>
+
+    <main>
+
+        <section id="productos">
+
+          <h2>Nuestros productos</h2>
+        <p>Descubri nuestras opciones de pasteleria artesanal</p>
+        
+            <figure>
+                <img src="imagenes/cookies.jpg" alt="cookies artesanales Dulcemel" width="150">
+                <figcaption>cookies artesanales de Dulcemel</figcaption>
+            </figure>
+
+            <h3 class="productos">Cookies</h3>
+            <p>Deliciosas <strong>cookies</strong> <em>caseras</em> <span>con diferentes sabores</span>.</p>
+
+            <ul>
+                <li>Doble chocolate</li>
+                <li>Chips de chocolate</li>
+                <li>Red velvet</li>
+                <li>Bon o bon</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>¿Como realizar un pedido?</h2>
+            <p>¡Hacer tu pedido es muy facil!</p>
+            <ol>
+                <li>Elegir el producto</li>
+                <li>Indicar la cantidad</li>
+                <li>Completar los datos de contacto</li>
+                <li>Confirmar el pedido</li>
+            </ol>
+        </section>
+
+        <blockquote cite="https://www.infobae.com/parati/gourmet/2018/07/14/damian-betular-la-pasteleria-es-como-el-arte-y-la-moda/">
+            "La pasteleria es como el arte y la moda"
+            <footer>-Damian Betular</footer>
+        </blockquote>
+
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]+" required>
+
+            <label for="cantidad">Cantidad:</label>
+            <input type="number" id="cantidad" name="cantidad" min="1" max="20" required>
+
+            <label for="sabor">Sabor:</label>
+            <select id="sabor" name="sabor">
+                <option value="Doble chocolate">Doble chocolate</option>
+                <option value="Chips de chocolate">Chips de chocolate</option>
+                <option value="Red velvet">Red velvet</option>
+                <option value="Bon o Bon">Bon o bon</option>
+            </select>
+
+            <button type="submit">Enviar pedido</button>
+        </form>
+
+      <section class="info-dulcemel">
+        <aside>
+            <h3>Un poquito sobre Dulcemel</h3>
+            <p>Trabajamos con ingredientes seleccionados y mucho cariño.</p>
+        </aside>
+
+        <div class="redes">
+            <h3>¡Seguinos y contactanos!</h3>
+            <a href="http://instagram.com/" target="_blank">Instagram</a>
+            <a href="http://wa.me/" target="_blak">WhatsApp</a>
+        </div>
+
+      <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <p>¿Queres hacer un pedido? ¡Estamos para ayudarte!</p>
+      </section>
+      </section>
+       
+    </main>
+
+    <footer>
+        <p>Dulcemel - Pasteleria artesanal</p>
+    </footer>
+</body>
+</html>
